@@ -1,3 +1,1 @@
-Welcome to the Hypatia.jl wiki!
-
-- [Cones reference](files/coneref.pdf "Cones reference")
+Please see the [cones reference](files/coneref.pdf "cones reference") document for mathematical details about some of Hypatia's cone oracle implementations.
