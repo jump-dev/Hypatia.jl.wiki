@@ -8,3 +8,4 @@ Raw computational results:
 
 Extra material:
 * [Tables](files/jordan_tables.pdf "Conic optimization with spectral functions on Euclidean Jordan algebras") for "Conic optimization with spectral functions on Euclidean Jordan algebras" paper
+* [Tables and model](files/sos_tables.pdf "Sum of squares generalizations for conic sets") for "Sum of squares generalizations for conic sets" paper
